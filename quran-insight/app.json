@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Quran Insight",
+    "slug": "quran-insight",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "assetBundlePatterns": ["**/*"],
+    "android": {
+      "package": "com.quraninsight.app"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Amiri&amp;family=Noto+Serif:wght@400;600;700&amp;family=Manrope:wght@400;600&amp;family=Scheherazade+New:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-low": "#f6f3f2",
+                    "inverse-primary": "#b0ceb4",
+                    "surface-container": "#f0eded",
+                    "on-primary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-fixed": "#1c1c19",
+                    "on-primary-fixed": "#062010",
+                    "background": "#fcf9f8",
+                    "tertiary-fixed": "#e7e2d8",
+                    "outline": "#737972",
+                    "error": "#ba1a1a",
+                    "secondary": "#5f5e5b",
+                    "primary-container": "#8daa91",
+                    "surface-dim": "#dcd9d9",
+                    "tertiary": "#615e56",
+                    "inverse-on-surface": "#f3f0f0",
+                    "on-tertiary-fixed-variant": "#49473f",
+                    "surface-container-highest": "#e4e2e1",
+                    "on-tertiary": "#ffffff",
+                    "primary": "#4a654f",
+                    "on-secondary-fixed-variant": "#474743",
+                    "on-error": "#ffffff",
+                    "on-background": "#1b1c1c",
+                    "on-tertiary-container": "#3b3932",
+                    "inverse-surface": "#303030",
+                    "surface-variant": "#e4e2e1",
+                    "on-primary-fixed-variant": "#334d38",
+                    "secondary-fixed-dim": "#c9c6c2",
+                    "surface-container-high": "#eae7e7",
+                    "primary-fixed-dim": "#b0ceb4",
+                    "surface-bright": "#fcf9f8",
+                    "on-primary-container": "#253f2b",
+                    "secondary-fixed": "#e5e2dd",
+                    "on-secondary-container": "#656461",
+                    "surface": "#fcf9f8",
+                    "on-error-container": "#93000a",
+                    "secondary-container": "#e5e2dd",
+                    "tertiary-fixed-dim": "#cbc6bc",
+                    "on-tertiary-fixed": "#1d1c16",
+                    "on-surface-variant": "#424842",
+                    "tertiary-container": "#a6a299",
+                    "primary-fixed": "#cceacf",
+                    "on-surface": "#1b1c1c",
+                    "surface-tint": "#4a654f",
+                    "outline-variant": "#c2c8c0",
+                    "on-secondary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "arabic-display": ["Amiri"],
+                    "body-md": ["Manrope"],
+                    "headline-lg": ["Noto Serif"],
+                    "body-lg": ["Manrope"],
+                    "label-sm": ["Manrope"],
+                    "headline-md": ["Noto Serif"],
+                    "arabic-reading": ["Scheherazade New"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .sacred-bg {
+            background-image: radial-gradient(circle at 2px 2px, rgba(141, 170, 145, 0.05) 1px, transparent 0);
+            background-size: 24px 24px;
+        }
+        .islamic-pattern {
+            mask-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M20 0l5 15h15l-12 9 5 16-13-10-13 10 5-16-12-9h15z' fill='%23000' fill-rule='evenodd'/%3E%3C/svg%3E");
+            background-color: currentColor;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background sacred-bg min-h-screen font-body-md">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-50 bg-[#FDFCF8] dark:bg-stone-950 shadow-[0_20px_20px_rgba(0,0,0,0.04)] border-b border-stone-200 dark:border-stone-800">
+<div class="flex flex-row-reverse justify-between items-center w-full px-6 py-4">
+<div class="flex items-center gap-4">
+<button class="p-2 text-[#8DAA91] hover:bg-[#8DAA91]/10 transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="font-noto-serif rtl text-lg text-2xl font-bold text-[#8DAA91] dark:text-[#A7C2AB]">بصيرة القرآن</h1>
+</div>
+<button class="p-2 text-[#8DAA91] hover:bg-[#8DAA91]/10 transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+</div>
+</header>
+<main class="max-w-2xl mx-auto px-6 py-8 pb-32">
+<!-- Hero Section: Verse -->
+<section class="mb-10 text-center relative overflow-hidden bg-surface-container-lowest rounded-3xl p-8 border border-[#E8E3D9] shadow-sm">
+<div class="absolute top-0 right-0 p-4 opacity-5 text-[#8DAA91]">
+<div class="w-24 h-24 islamic-pattern"></div>
+</div>
+<div class="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-secondary-container text-on-secondary-container text-label-sm mb-6">
+<span>سورة البقرة</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span>الآية ٢٨٦</span>
+</div>
+<h2 class="font-arabic-reading text-arabic-reading text-primary-fixed-variant leading-relaxed mb-6" dir="rtl">
+                لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ...
+            </h2>
+<p class="font-body-md text-on-surface-variant leading-relaxed italic opacity-80">
+                "Allah does not charge a soul except [with that within] its capacity. It will have [the consequence of] what [good] it has gained, and it will bear [the consequence of] what [evil] it has earned."
+            </p>
+</section>
+<!-- Insights Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-card-gap">
+<!-- Main Message -->
+<div class="md:col-span-2 bg-surface-container-lowest rounded-2xl p-6 border border-[#E8E3D9] flex gap-4 items-start shadow-sm">
+<div class="w-12 h-12 rounded-full bg-primary-container/10 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<div class="space-y-2">
+<h3 class="font-headline-md text-primary">الرسالة الأساسية</h3>
+<p class="font-body-md text-on-surface leading-relaxed">
+                        الرحمة الإلهية تتجلى في تكليف الإنسان بما يطيق فقط. هذه الآية هي ميثاق الحرية النفسية، حيث تخبرك أن قدراتك مصممة تماماً لتجاوز تحدياتك الحالية.
+                    </p>
+</div>
+</div>
+<!-- Practical Lesson -->
+<div class="bg-surface-container-lowest rounded-2xl p-6 border border-[#E8E3D9] flex flex-col gap-4 shadow-sm">
+<div class="w-10 h-10 rounded-xl bg-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary" data-icon="lightbulb">lightbulb</span>
+</div>
+<div class="space-y-2">
+<h3 class="font-headline-md text-on-secondary-container">درس عملي</h3>
+<p class="font-body-md text-on-surface-variant">
+                        توقف عن لوم نفسك على ما هو خارج إرادتك. ركز جهدك في "ما كسبت" من خير متاح بين يديك اليوم.
+                    </p>
+</div>
+</div>
+<!-- Summary -->
+<div class="bg-surface-container-lowest rounded-2xl p-6 border border-[#E8E3D9] flex flex-col gap-4 shadow-sm">
+<div class="w-10 h-10 rounded-xl bg-tertiary-container/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary" data-icon="article">article</span>
+</div>
+<div class="space-y-2">
+<h3 class="font-headline-md text-tertiary">ملخص قصير</h3>
+<p class="font-body-md text-on-surface-variant">
+                        لا حرج، لا ضيق، ومسؤولية فردية عادلة. الله يعلم سعتك أكثر مما تعلمها أنت.
+                    </p>
+</div>
+</div>
+</div>
+<!-- Action Button -->
+<div class="mt-12 flex justify-center">
+<button class="bg-[#8DAA91] text-on-primary px-10 py-4 rounded-full font-bold shadow-lg shadow-[#8DAA91]/20 flex items-center gap-3 active:scale-95 transition-all">
+<span>متابعة القراءة</span>
+<span class="material-symbols-outlined rotate-180" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 bg-[#FDFCF8] dark:bg-stone-950 flex flex-row-reverse justify-around items-center px-4 pb-6 pt-3 shadow-[0_-4px_20px_rgba(0,0,0,0.04)] border-t border-stone-200 dark:border-stone-800 rounded-t-3xl">
+<a class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 px-4 py-2 hover:text-[#8DAA91] transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-noto-serif rtl text-[12px] font-medium">الرئيسية</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 px-4 py-2 hover:text-[#8DAA91] transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="menu_book">menu_book</span>
+<span class="font-noto-serif rtl text-[12px] font-medium">القراءة</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#8DAA91]/15 text-[#8DAA91] rounded-full px-6 py-2 active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="auto_awesome" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="font-noto-serif rtl text-[12px] font-bold">رؤى</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 px-4 py-2 hover:text-[#8DAA91] transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-noto-serif rtl text-[12px] font-medium">الإعدادات</span>
+</a>
+</nav>
+<!-- Decorative Illustration Background Element -->
+<div class="fixed top-1/2 left-0 -translate-y-1/2 -z-10 opacity-20 hidden lg:block">
+<img class="w-64 h-auto rounded-full blur-3xl" data-alt="abstract organic geometric islamic pattern in soft sage green and beige tones with subtle paper texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiwSYkJBafXeap_iqjBteTaGY88kBrr3SzS1Tgi0T5HCS4_IKBbCkjTzgRcRAYjx-mPwP6s6OvznKyQWsFDUyiSLRNsOa91_nOCpXWaGJ-t046wtZ3L9FVyp4zcEVe_EQzL28rQAOohXUvpWw33f4R9S93ogEswkyBUH3aD6iPcaIeG6tyWoUrcF8mQhqgcdXNOFKVuJhTMx0ABsoHOki9mXUR4-XbQSNvEoE5R_1D4jdJ3x4UftAgmYpkhAnGLCrvo7SkTOJDCysb"/>
+</div>
+</body></html>

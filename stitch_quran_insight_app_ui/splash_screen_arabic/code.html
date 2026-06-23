@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>بصيرة القرآن - Splash Screen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&amp;family=Noto+Serif:wght@400;700&amp;family=Scheherazade+New:wght@400;700&amp;family=Manrope:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-low": "#f6f3f2",
+                    "inverse-primary": "#b0ceb4",
+                    "surface-container": "#f0eded",
+                    "on-primary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-fixed": "#1c1c19",
+                    "on-primary-fixed": "#062010",
+                    "background": "#fcf9f8",
+                    "tertiary-fixed": "#e7e2d8",
+                    "outline": "#737972",
+                    "error": "#ba1a1a",
+                    "secondary": "#5f5e5b",
+                    "primary-container": "#8daa91",
+                    "surface-dim": "#dcd9d9",
+                    "tertiary": "#615e56",
+                    "inverse-on-surface": "#f3f0f0",
+                    "on-tertiary-fixed-variant": "#49473f",
+                    "surface-container-highest": "#e4e2e1",
+                    "on-tertiary": "#ffffff",
+                    "primary": "#4a654f",
+                    "on-secondary-fixed-variant": "#474743",
+                    "on-error": "#ffffff",
+                    "on-background": "#1b1c1c",
+                    "on-tertiary-container": "#3b3932",
+                    "inverse-surface": "#303030",
+                    "surface-variant": "#e4e2e1",
+                    "on-primary-fixed-variant": "#334d38",
+                    "secondary-fixed-dim": "#c9c6c2",
+                    "surface-container-high": "#eae7e7",
+                    "primary-fixed-dim": "#b0ceb4",
+                    "surface-bright": "#fcf9f8",
+                    "on-primary-container": "#253f2b",
+                    "secondary-fixed": "#e5e2dd",
+                    "on-secondary-container": "#656461",
+                    "surface": "#fcf9f8",
+                    "on-error-container": "#93000a",
+                    "secondary-container": "#e5e2dd",
+                    "tertiary-fixed-dim": "#cbc6bc",
+                    "on-tertiary-fixed": "#1d1c16",
+                    "on-surface-variant": "#424842",
+                    "tertiary-container": "#a6a299",
+                    "primary-fixed": "#cceacf",
+                    "on-surface": "#1b1c1c",
+                    "surface-tint": "#4a654f",
+                    "outline-variant": "#c2c8c0",
+                    "on-secondary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "16px",
+                    "container-padding": "24px",
+                    "card-gap": "20px",
+                    "base": "8px"
+            },
+            "fontFamily": {
+                    "arabic-display": ["Amiri"],
+                    "body-md": ["Manrope"],
+                    "headline-lg": ["Noto Serif"],
+                    "body-lg": ["Manrope"],
+                    "label-sm": ["Manrope"],
+                    "headline-md": ["Noto Serif"],
+                    "arabic-reading": ["Scheherazade New"]
+            },
+            "fontSize": {
+                    "arabic-display": ["42px", {"lineHeight": "1.8", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-sm": ["13px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "arabic-reading": ["32px", {"lineHeight": "2.0", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        .islamic-pattern {
+            background-color: #fcf9f8;
+            background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M40 0l5.5 15.5L61 10l-5.5 15.5L71 31l-15.5 5.5L61 52l-15.5-5.5L40 62l-5.5-15.5L19 52l5.5-15.5L9 31l15.5-5.5L19 10l15.5 5.5z' fill='%238daa91' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+
+        .gradient-radial {
+            background: radial-gradient(circle, rgba(253,252,248,0) 0%, rgba(246,243,242,1) 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex items-center justify-center overflow-hidden islamic-pattern">
+<!-- Ambient Shadow Overlay for Depth -->
+<div class="fixed inset-0 pointer-events-none gradient-radial opacity-60"></div>
+<!-- Main Content Canvas -->
+<main class="relative z-10 w-full max-w-lg px-container-padding flex flex-col items-center justify-center text-center">
+<!-- Logo Container -->
+<div class="relative mb-12">
+<!-- Decorative ring behind logo -->
+<div class="absolute inset-0 scale-150 opacity-10 flex items-center justify-center">
+<svg class="text-primary animate-spin-slow" height="200" viewbox="0 0 100 100" width="200">
+<path d="M50 5 L55 35 L85 40 L55 45 L50 75 L45 45 L15 40 L45 35 Z" fill="currentColor"></path>
+</svg>
+</div>
+<!-- Primary App Icon -->
+<div class="w-32 h-32 bg-surface-container-lowest rounded-full shadow-[0_20px_40px_rgba(0,0,0,0.06)] flex items-center justify-center border border-outline-variant/30 relative">
+<span class="material-symbols-outlined text-[64px] text-primary" data-icon="menu_book" style="font-variation-settings: 'FILL' 1;">menu_book</span>
+</div>
+</div>
+<!-- Typography Stack -->
+<div class="space-y-4">
+<!-- Brand Name (Using JSON Identity) -->
+<h1 class="font-arabic-display text-[56px] leading-tight text-primary drop-shadow-sm">
+                بصيرة القرآن
+            </h1>
+<!-- Elegant Divider Motif -->
+<div class="flex items-center justify-center gap-4 opacity-30">
+<div class="h-[1px] w-12 bg-primary"></div>
+<span class="material-symbols-outlined text-sm text-primary" data-icon="star">star</span>
+<div class="h-[1px] w-12 bg-primary"></div>
+</div>
+<!-- Subtitle -->
+<p class="font-headline-md text-secondary max-w-xs mx-auto leading-relaxed">
+                وضوح مقدس لرحلتك اليومية في التأمل
+            </p>
+</div>
+<!-- Progress Indicator (Minimalist Style) -->
+<div class="absolute bottom-16 w-full px-12 flex flex-col items-center gap-6">
+<div class="w-48 h-[2px] bg-outline-variant/30 rounded-full overflow-hidden">
+<div class="h-full bg-primary-container w-1/3 rounded-full"></div>
+</div>
+<p class="font-label-sm text-outline tracking-widest">
+                جاري التحميل...
+            </p>
+</div>
+</main>
+<!-- Decorative Corner Accents -->
+<div class="fixed top-0 right-0 w-32 h-32 opacity-20 pointer-events-none">
+<svg class="fill-primary-container" viewbox="0 0 100 100">
+<path d="M0,0 L100,0 L100,100 C100,44.77 55.23,0 0,0 Z"></path>
+</svg>
+</div>
+<div class="fixed bottom-0 left-0 w-32 h-32 opacity-20 pointer-events-none rotate-180">
+<svg class="fill-primary-container" viewbox="0 0 100 100">
+<path d="M0,0 L100,0 L100,100 C100,44.77 55.23,0 0,0 Z"></path>
+</svg>
+</div>
+<!-- Background Decorative Image (Subtle) -->
+<div class="fixed inset-0 -z-10 opacity-5">
+<img class="w-full h-full object-cover" data-alt="abstract architectural close-up of mosque ceiling with intricate geometric patterns and warm soft natural light filtering through" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYm6uPOgF8Se47QI4HG7zDS356zG5BAjiJXqItLj-wdljnk4CP-VyNM07_Ap-fmkccCEOgI1E6kUD2YHJYML63XLPslRC_I2aFaomb_oU8oJ4fP3jSkt0XWXoMl8ZMUiXmNuNbIUiuFIoT79fUnFI-XREJIYxiniYy0iYHst_6aUk43WJXo8X3Y4txUcuHiamWkrqpyF8Z0MIr6sdDigcqb5acByDV-ILL6wSkZ0TgEVvk0B6dcWel7OXpy1YtH2WK_y2X6oWd0YIM"/>
+</div>
+</body></html>

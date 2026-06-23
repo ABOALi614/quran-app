@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Amiri&amp;family=Scheherazade+New&amp;family=Noto+Serif:wght@400;700&amp;family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#f6f3f2",
+                        "inverse-primary": "#b0ceb4",
+                        "surface-container": "#f0eded",
+                        "on-primary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed": "#1c1c19",
+                        "on-primary-fixed": "#062010",
+                        "background": "#fcf9f8",
+                        "tertiary-fixed": "#e7e2d8",
+                        "outline": "#737972",
+                        "error": "#ba1a1a",
+                        "secondary": "#5f5e5b",
+                        "primary-container": "#8daa91",
+                        "surface-dim": "#dcd9d9",
+                        "tertiary": "#615e56",
+                        "inverse-on-surface": "#f3f0f0",
+                        "on-tertiary-fixed-variant": "#49473f",
+                        "surface-container-highest": "#e4e2e1",
+                        "on-tertiary": "#ffffff",
+                        "primary": "#4a654f",
+                        "on-secondary-fixed-variant": "#474743",
+                        "on-error": "#ffffff",
+                        "on-background": "#1b1c1c",
+                        "on-tertiary-container": "#3b3932",
+                        "inverse-surface": "#303030",
+                        "surface-variant": "#e4e2e1",
+                        "on-primary-fixed-variant": "#334d38",
+                        "secondary-fixed-dim": "#c9c6c2",
+                        "surface-container-high": "#eae7e7",
+                        "primary-fixed-dim": "#b0ceb4",
+                        "surface-bright": "#fcf9f8",
+                        "on-primary-container": "#253f2b",
+                        "secondary-fixed": "#e5e2dd",
+                        "on-secondary-container": "#656461",
+                        "surface": "#fcf9f8",
+                        "on-error-container": "#93000a",
+                        "secondary-container": "#e5e2dd",
+                        "tertiary-fixed-dim": "#cbc6bc",
+                        "on-tertiary-fixed": "#1d1c16",
+                        "on-surface-variant": "#424842",
+                        "tertiary-container": "#a6a299",
+                        "primary-fixed": "#cceacf",
+                        "on-surface": "#1b1c1c",
+                        "surface-tint": "#4a654f",
+                        "outline-variant": "#c2c8c0",
+                        "on-secondary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "arabic-display": ["Amiri"],
+                        "body-md": ["Manrope"],
+                        "headline-lg": ["Noto Serif"],
+                        "body-lg": ["Manrope"],
+                        "label-sm": ["Manrope"],
+                        "headline-md": ["Noto Serif"],
+                        "arabic-reading": ["Scheherazade New"]
+                    },
+                    "fontSize": {
+                        "arabic-display": ["42px", {"lineHeight": "1.8", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-sm": ["13px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "arabic-reading": ["32px", {"lineHeight": "2.0", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .sacred-pattern {
+            background-color: #fcf9f8;
+            background-image: radial-gradient(#8daa91 0.5px, transparent 0.5px);
+            background-size: 24px 24px;
+            opacity: 0.05;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-md min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-[#FDFCF8] dark:bg-stone-950 border-b border-stone-200 dark:border-stone-800 shadow-[0_20px_20px_rgba(0,0,0,0.04)]">
+<div class="flex flex-row-reverse justify-between items-center w-full px-6 py-4">
+<div class="flex items-center gap-4">
+<button class="active:scale-95 duration-200 hover:bg-[#8DAA91]/10 p-2 rounded-full">
+<span class="material-symbols-outlined text-[#8DAA91] dark:text-[#A7C2AB]">arrow_forward</span>
+</button>
+<h1 class="font-noto-serif rtl text-lg font-bold text-[#8DAA91] dark:text-[#A7C2AB]">بصيرة القرآن</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="active:scale-95 duration-200 hover:bg-[#8DAA91]/10 p-2 rounded-full">
+<span class="material-symbols-outlined text-[#8DAA91] dark:text-[#A7C2AB]">share</span>
+</button>
+<button class="active:scale-95 duration-200 hover:bg-[#8DAA91]/10 p-2 rounded-full">
+<span class="material-symbols-outlined text-[#8DAA91] dark:text-[#A7C2AB]">bookmark</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-1 mt-20 mb-28 px-6 max-w-3xl mx-auto w-full">
+<!-- Ayah Hero Section -->
+<section class="relative mb-10 text-center">
+<div class="absolute inset-0 sacred-pattern -z-10 rounded-3xl"></div>
+<div class="py-12 px-8">
+<span class="text-label-sm font-label-sm text-primary mb-4 block opacity-60">سورة البقرة • آية ٢٥٥</span>
+<p class="font-arabic-display text-arabic-display text-on-surface mb-6 leading-relaxed">
+                    اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ
+                </p>
+<div class="flex justify-center">
+<div class="w-16 h-px bg-outline-variant opacity-30"></div>
+<span class="mx-4 text-primary opacity-40">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</span>
+<div class="w-16 h-px bg-outline-variant opacity-30"></div>
+</div>
+</div>
+</section>
+<!-- Tafsir Content Card -->
+<article class="bg-surface-container-lowest border border-[#E8E3D9] rounded-2xl p-8 shadow-[0_20px_20px_rgba(0,0,0,0.04)]">
+<header class="flex justify-between items-center mb-8 border-b border-outline-variant/20 pb-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">menu_book</span>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">تفسير ابن كثير</h2>
+<p class="text-label-sm font-label-sm text-secondary">القرن الثامن الهجري</p>
+</div>
+</div>
+<button class="text-primary hover:bg-primary/5 px-4 py-2 rounded-full border border-primary/20 text-sm font-medium transition-colors">
+                    تغيير المصدر
+                </button>
+</header>
+<div class="space-y-6 text-right">
+<p class="font-body-lg text-body-lg text-on-surface leading-loose">
+                    هذه آية الكرسي ولها شأن عظيم، قد صح الحديث عن رسول الله صلى الله عليه وسلم بأنها أفضل آية في كتاب الله. 
+                    قال الإمام أحمد: حدثنا عبد الرزاق، أخبرنا سفيان، عن سعيد الجريري، عن أبي السليل، عن عبد الله بن رباح، عن أبي بن كعب أن النبي صلى الله عليه وسلم سأله: "أي آية في كتاب الله أعظم؟" قال: الله ورسوله أعلم. فرددها مرارا، ثم قال أبي: آية الكرسي. قال: "ليهنك العلم أبا المنذر".
+                </p>
+<div class="bg-surface-container-low p-6 rounded-xl border-r-4 border-primary/40">
+<p class="font-body-md text-body-md text-on-surface-variant italic">
+                        قوله: (اللَّهُ لا إِلَهَ إِلا هُوَ) إخبار بأنه المتفرد بالإلهية لجميع الخلائق. (الْحَيُّ الْقَيُّومُ) أي: الحي في نفسه الذي لا يموت أبدا، القيم لغيره.
+                    </p>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface leading-loose">
+                    وكان قتادة يقول: (الْقَيُّومُ) القائم على خلقه بآجالهم وأعمالهم وأرزاقهم. (لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ) أي: لا يعتريه نقص ولا غفلة ولا ذهول عن خلقه، بل هو قائم على كل نفس بما كسبت، شهيد على كل شيء، لا يغيب عنه شيء، ولا يخفى عليه خافية. والسنة: هي النعاس، ولهذا قال: (وَلَا نَوْمٌ) لأنه أقوى من السنة.
+                </p>
+<!-- Decorative Separator -->
+<div class="flex justify-center py-4">
+<span class="material-symbols-outlined text-outline-variant opacity-40">filter_vintage</span>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface leading-loose">
+                    وقوله: (لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ) إخبار بأن الجميع عبيده وفي ملكه، وتحت قهره وسلطانه، كقوله: (إِنْ كُلُّ مَنْ فِي السَّمَاوَاتِ وَالْأَرْضِ إِلا آتِي الرَّحْمَنِ عَبْدًا * لَقَدْ أَحْصَاهُمْ وَعَدَّهُمْ عَدًّا).
+                </p>
+</div>
+<!-- Footer Meta -->
+<footer class="mt-12 pt-6 border-t border-outline-variant/20 flex flex-wrap gap-3">
+<span class="bg-surface-container text-secondary text-label-sm px-4 py-1.5 rounded-full">#توحيد</span>
+<span class="bg-surface-container text-secondary text-label-sm px-4 py-1.5 rounded-full">#عظمة_الله</span>
+<span class="bg-surface-container text-secondary text-label-sm px-4 py-1.5 rounded-full">#آية_الكرسي</span>
+</footer>
+</article>
+<!-- Navigation Buttons -->
+<div class="flex justify-between items-center mt-10 mb-12">
+<button class="flex items-center gap-2 text-primary font-medium hover:bg-primary/5 px-6 py-3 rounded-full transition-all">
+<span class="material-symbols-outlined">chevron_right</span>
+<span>الآية السابقة</span>
+</button>
+<button class="flex items-center gap-2 text-primary font-medium hover:bg-primary/5 px-6 py-3 rounded-full transition-all">
+<span>الآية التالية</span>
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 bg-[#FDFCF8] dark:bg-stone-950 border-t border-stone-200 dark:border-stone-800 shadow-[0_-4px_20px_rgba(0,0,0,0.04)] px-4 pb-6 pt-3 flex flex-row-reverse justify-around items-center rounded-t-3xl">
+<a class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 px-4 py-2 hover:text-[#8DAA91] transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined mb-1">home</span>
+<span class="font-noto-serif rtl text-[12px] font-medium">الرئيسية</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#8DAA91]/15 text-[#8DAA91] rounded-full px-6 py-2 transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">menu_book</span>
+<span class="font-noto-serif rtl text-[12px] font-bold">القراءة</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 px-4 py-2 hover:text-[#8DAA91] transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined mb-1">auto_awesome</span>
+<span class="font-noto-serif rtl text-[12px] font-medium">رؤى</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 px-4 py-2 hover:text-[#8DAA91] transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined mb-1">settings</span>
+<span class="font-noto-serif rtl text-[12px] font-medium">الإعدادات</span>
+</a>
+</nav>
+</body></html>
